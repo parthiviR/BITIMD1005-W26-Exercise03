@@ -1,0 +1,156 @@
+/* PAGE STRUCTURE  */
+
+/* Make the body a flex container to stack header, main, footer vertically */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  /*
+    ADD FLEX STYLES HERE
+    display
+    flex-direction
+  */
+}
+
+/* Make main grow to fill available space (pushes footer to bottom) */
+main {
+  /*
+    ADD FLEX STYLES HERE
+    flex
+  */
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+/* Use Flexbox to put logo on left, nav on right */
+header {
+  background-color: #2d3748;
+  color: white;
+  padding: 15px 30px;
+  /*
+    ADD FLEX STYLES HERE
+    display
+    justify-content (hint: space-between)
+    align-items
+  */
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+/* Use Flexbox to arrange nav links in a row with space between them */
+header nav {
+  /*
+    ADD FLEX STYLES HERE
+    display
+    gap
+  */
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/*
+Add Hover effects to the navigation so its highlighted when hovered on it.
+*/
+
+/* CARDS SECTION */
+
+/* Use Flexbox to arrange cards in a row */
+ul.cards {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  /*
+    ADD FLEX STYLES HERE
+    display
+    flex-direction
+    gap
+  */
+}
+
+/* Make each card grow equally */
+ul.cards li {
+  /*
+    ADD FLEX STYLES HERE
+    flex
+  */
+  padding: 20px;
+  background-color: #4299e1;
+  color: white;
+  border-radius: 8px;
+}
+
+/* FEATURES SECTION */
+
+/* Use Flexbox to arrange features in a row */
+ul.features {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  /*
+    ADD FLEX STYLES HERE
+    display
+    gap
+    justify-content (hint: try center or space-around)
+  */
+}
+
+ul.features li {
+  padding: 15px 25px;
+  background-color: #48bb78;
+  color: white;
+  border-radius: 4px;
+}
+
+/* FOOTER */
+
+/* Use Flexbox to put copyright on left, nav on right */
+footer {
+  background-color: #1a202c;
+  color: #a0aec0;
+  padding: 20px 30px;
+  /*
+    ADD FLEX STYLES HERE
+    display
+    justify-content (hint: space-between)
+    align-items
+  */
+}
+
+/* Use Flexbox to arrange footer links in a row */
+footer nav {
+  /*
+    ADD FLEX STYLES HERE
+    display
+    gap
+  */
+}
+
+footer nav a {
+  color: #a0aec0;
+  text-decoration: none;
+}
+
+/******************************/
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
